@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+// Metadata khusus halaman About.
+export const metadata: Metadata = {
+    title: "About | Belajar Next.js",
+    description: "Halaman tentang profil Achmad Dzaki Habibullah Al Azhar.",
+};
+
 export default function about () {
     return (
         <div className="pb-16 text-black p-20">
